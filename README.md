@@ -1,3 +1,6 @@
+### Work in progress 
+
+<!--
 # Microchip ZSDK for Zephyr
 
 This repository contains the **Microchip SDK for Zephyr (ZSDK)**, which is Microchip’s primary downstream enablement for the Zephyr RTOS.
@@ -97,3 +100,5 @@ required for the radio. The `west blobs fetch` command downloads these
 libraries.
 
 [zephyr-getting-started]: https://docs.zephyrproject.org/latest/develop/getting_started/index.html
+
+-->
